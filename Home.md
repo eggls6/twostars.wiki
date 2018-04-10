@@ -41,9 +41,7 @@ of the planet shall be small. Then, the orbital evolution of the system is deter
 * the eccentricity of the binary star’s orbit: e1,
 * and the initial positions (mean longitudes) of all bodies on their respective orbits: M1; M2.
 
-The analytic theory developed in [Georgakarakos & Eggl (2015)](#ge2015) is used in the module
-to propagate the system in time and determine the mutual positions of the binary star
-and the planet.
+For details on the analytic theory see [Georgakarakos & Eggl (2015)](#ge2015). 
 
 ### Stellar Radiative Properties
 The radiative properties of a star are determined by relations between:
