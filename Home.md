@@ -160,8 +160,7 @@ Two dominant frequencies appear in the insolation. The higher frequency (around 
 1=280 [1/D]) stems from the evolution of the planet’s orbit.
 
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars5.png)
-Figure 5: The planet orbits two sunlike stars.  
-One can also see that stellar eclipses are complete for both stars
+Figure 5: The planet orbits two sun-like stars. Stellar eclipses are complete for both stars
 (spikes reach down to the abscissa), since they are of identical size and luminosity.
 In contrast, the smaller K-class star in Figure 4 is not able to block all the light of the
 larger G-class star.
