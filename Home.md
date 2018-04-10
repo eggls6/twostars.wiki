@@ -61,7 +61,7 @@ Additionally, we assume that the stars’ energy output is constant in time and 
 the stellar components of the binary star are distant enough to evolve independently
 on the ZAMS. In other words, we exclude systems that fill their mutual Roche-radii
 as well as systems that exhibit non-negligible mass transfer or common envelope evolution.
-Light travel time corrections for the planetary insolation have been neglected.
+Light travel time corrections for the planetary insolation have been neglected as well.
 The stellar spectra are modeled via effective temperature based Planck-curves without
 emission or absorption lines. The band-integrated fluxes are then calculated using an
 iterative method developed by [Widger Jr & Woodall (1976)](#ww76). This can be changed by
