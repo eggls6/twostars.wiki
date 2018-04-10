@@ -78,7 +78,11 @@ As a consequence, the rotation period and the direction of the planet’s spin v
 
 ## How-to? <a name="howto"></a>
 
-1. call _checkconf_ once at the beginning
+1. The routine _checkconf_ should be called before
+the start of the simulation, to ensure that all variables are initialized and that 
+the desired initial conditions constitute a dynamically stable system compatible with
+the limitations of the analytical propagator.
+
 2. call _insolation1_ or _insolation2_ to calculate spectrally resolved insolation, i.e. the flux in each band at time _t_.
 
 The routine _checkconf_ should be called once before
