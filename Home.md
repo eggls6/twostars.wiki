@@ -94,7 +94,7 @@ Common input variables for both subroutines are:
 
 |  Input Variables   | Code      | Units | Description |
 |----------|-------------|------|-------------------------------------------| 
-| &Omega; | spin(1) | [deg] | initial planetary obliquity, i.e. the angle between orbit angular momentum (z-axis) and the x-axis.|
+| &Omega; | spin(1) | [deg] | initial planetary obliquity, i.e. the angle between orbit angular momentum (z-axis) and the system's x-axis. The latter is pointing along the initial eccentricity vector of the binary star's orbit.|
 |  &alpha; |  spin(2) | [deg] | initial angle of precession, angle between x-axis and the planetary spin vector projected onto the xy plane |
 | P      | spin (3) | [days] | rotation period of the planet
 | &eta; |  spin(4)   |  [deg] | (initial) angle between x-axis and zero-meridian measured along the planet’s equator |
