@@ -21,7 +21,6 @@ Fortran 90
 
 ## Background
 Circumbinary planets experience potentially large changes in the amount of incident starlight (insolation). This is due to the constantly changing distances between the stars and the planet.
-This is a consequence of the fact that the binary star - planet configuration constitutes a hierarchical three body problem. 
 
 ### Orbital Motion
 
