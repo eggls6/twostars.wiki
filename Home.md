@@ -51,8 +51,7 @@ The following parameters are relevant to describing radiative properties of a st
 * the stellar metallicity
 * the stellar surface gravity / mass
 
-In order to allow for a consistent treatment of these quantities we offer the subroutine
-we offer the subroutine
+In order to allow for a self-consistent treatment of these quantities we offer the subroutine
 _insolation1_ that merely requires the input of stellar masses and metallicity1 and determines
 the other values by a Zero Age Main Sequence (ZAMS) least squares fit [(Tout
 et al., 1996)](#t96). This fit, however, underestimates the luminosity values for the Sun a bit,
