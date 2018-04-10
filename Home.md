@@ -145,11 +145,8 @@ In order to demonstrate the use of the module _twostars_m_, a test-program
 is provided: _twostars2_ works with the subroutine _insolation2_. The program simulates a simple
 time propagation of the system. The evolution of planetary insolation, declinations
 &delta; and the hour angles &eta; is written in a .csv file. Figures 4 and 5 contain the results of two test cases. The latter feature stars with effective temperatures of 5777 [K]
-and a radius of 1 [Rsun] for G-stars and 5000 [K] and 0.9 [Rsun] for K-stars. One
-can see that the insolation changes are both frequent and of considerable amplitude.
-This is not only due to the stellar motion itself. The change in the planet’s orbit also
-contributes significantly. 
-
+and a radius of 1 [Rsun] for G-stars and 5000 [K] and 0.9 [Rsun] for K-stars. 
+ 
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars4.png)
 
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars5.png)
