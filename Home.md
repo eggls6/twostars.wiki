@@ -1,12 +1,11 @@
 # Analytic Insolation Calculator for Circumbinary Planets
 
 ## Project
-This project provides a time resolved insolation flux calculation for circumbinary planets.
-Since the three-body problem is solved analytically for planets on initially
-circular orbit, it is not necessary to propagate orbits numerically. For any time t, the state and insolation 
-of the system can be retrieved immediately.
+This project provides a time resolved insolation calculator for circumbinary planets.
+The relativistic three-body problem (star-star-planet) is solved analytically for planets on initially
+circular orbits. It is not necessary to propagate orbits numerically. For any moment in time t, the state vectors of the system as well as the incident stellar flux in predefined spectral bands (insolation) can be retrieved instantaneously.
 
-The module _twostars_m.f90_ contains the analytic orbit propagator [(Georgakarakos & Eggl 2015)](#ge2015) that describes the orbit evolution of circumbinary planets as well as routines to evaluate the amount and spectral distribution of the insolation on an extended, rotating planet. Stellar eclipses are simulated as well. In [Popp & Eggl (2017)](#pe2017) this module was coupled with a (proprietary) general circulation model (GCM) to investigate the impact of variable insolation conditions on the climate of Earth-like circumbinary planets.
+The module _twostars_m.f90_ contains the analytic orbit propagator [(Georgakarakos & Eggl 2015)](#ge2015) that describes the orbit evolution of circumbinary planets as well as routines to evaluate the amount and spectral distribution of the combined stellar flux on an extended, rotating planet. Stellar eclipses are simulated as well. In [Popp & Eggl (2017)](#pe2017) this module was coupled with a (proprietary) general circulation model (GCM) to investigate the impact of variable insolation conditions on the climate of Earth-like circumbinary planets.
 
 
 # Table of Contents
@@ -55,8 +54,8 @@ The radiative properties of a star are determined by relations between:
 In order to allow for a consistent treatment of these quantities we offer the subroutine
 we offer the subroutine
 _insolation1_ that merely requires the input of stellar masses and metallicity1 and determines
-the other values by a Zero Age Main Sequence (ZAMS) least squares fit (Tout
-et al., 1996). This fit, however, underestimates the luminosity values for the Sun a bit,
+the other values by a Zero Age Main Sequence (ZAMS) least squares fit [(Tout
+et al., 1996)](#t96). This fit, however, underestimates the luminosity values for the Sun a bit,
 so that it was decided to include the subroutine _insolation2_ where explicit values for
 the stellar radii and effective temperatures can be entered independently from the stars’
 masses.
@@ -186,5 +185,7 @@ Siegfried Eggl, Max Popp
 [Georgakarakos, N., & Eggl, S. (2015). Analytic orbit propagation for transiting circumbinary planets. The Astrophysical Journal, 802(2), 94.](http://iopscience.iop.org/article/10.1088/0004-637X/802/2/94/meta) <a name="ge2015"></a>
 
 [Popp, M., & Eggl, S. (2017). Climate variations on Earth-like circumbinary planets. Nature communications, 8, 14957.](https://www.nature.com/articles/ncomms14957)<a name="pe2017"></a>
+
+[Tout, C. A., Pols, O. R., Eggleton, P. P., & Han, Z. (1996). Zero-age main-sequence radii and luminosities as analytic functions of mass and metallicity. Monthly Notices of the Royal Astronomical Society, 281(1), 257-262.](https://academic.oup.com/mnras/article/281/1/257/1066409) <a name="t96"></a>
 
 [Widger Jr, W. K., & Woodall, M. P. (1976). Integration of the Planck blackbody radiation function. Bulletin of the American Meteorological Society, 57(10), 1217-1219.](https://journals.ametsoc.org/doi/abs/10.1175/1520-0477(1976)057%3C1217%3AIOTPBR%3E2.0.CO%3B2) <a name="ww76"></a>
