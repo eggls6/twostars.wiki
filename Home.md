@@ -72,7 +72,7 @@ The stars may also block each other’s light in a co-planar configuration. Stel
 are accounted for. Eclipses scale with the stars’ luminosity and covered surface ratios.
 
 ### Planetary Spin
-Planets are approximated as rigid spheres. As such
+Planets are approximated as rigid spheres. As such,
 effects due to tides or the planet’s rotational oblateness are neglected.
 As a consequence, the rotation period and the direction of the planet’s spin vector remain constant.
 
