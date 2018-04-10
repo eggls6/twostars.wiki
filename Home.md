@@ -44,11 +44,13 @@ of the planet shall be small. Then, the orbital evolution of the system is deter
 For details on the analytic theory see [Georgakarakos & Eggl (2015)](#ge2015). 
 
 ### Stellar Radiative Properties
-The radiative properties of a star are determined by relations between:
-• stellar radius
-• effective temperature
-• stellar metallicity
-• stellar surface gravity / mass
+The following parameters are relevant to describing radiative properties of a star such as its luminosity and the spectral distribution of its light. 
+
+* the stellar radius
+* the star's effective temperature
+* the stellar metallicity
+* the stellar surface gravity / mass
+
 In order to allow for a consistent treatment of these quantities we offer the subroutine
 we offer the subroutine
 _insolation1_ that merely requires the input of stellar masses and metallicity1 and determines
