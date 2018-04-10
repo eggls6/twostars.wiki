@@ -74,7 +74,7 @@ are accounted for. Eclipses scale with the stars’ luminosity and covered surfa
 ### Planetary Spin
 Planets are approximated as rigid spheres. As such
 effects due to tides or the planet’s rotational oblateness are neglected.
-The rotation period and the direction of the planet’s spin vector remain constant.
+As a consequence, the rotation period and the direction of the planet’s spin vector remain constant.
 
 ## How-to? <a name="howto"></a>
 
