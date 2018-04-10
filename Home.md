@@ -128,9 +128,8 @@ Output variables common to both routines are:
 
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars2a.png)
 
-Figure 1: The circumbinary planet setup projected into the xy-plane. The quantities
-m0;m1;m2 and r0; r1; r2 denote the masses and the binary-barycentric distances of
-the two stars and the planet, respectively. For a description of the angles, see Table 1.
+Figure 1: The circumbinary planet setup projected into the orbit plane. The quantities
+m0; m1; m2 and a1, a2 denote the system masses and semimajor axes of the binary and the planetary orbit, respectively. 
 The x-axis is aligned with the initial direction of the pericenter of the binary. Please
 note that the angles &phi; and &delta; are projections. The actual angles are measured along
 the planet’s equator, not the orbital plane (ecliptic).
@@ -139,8 +138,6 @@ the planet’s equator, not the orbital plane (ecliptic).
 
 Same as Figure 2 but projected into the xz-plane. The system is coplanar,
 and the z-axis is aligned with the orbital angular momentum axis. 
-The angles  &phi; and &delta; show the projected hour angles and declinations of the stars 
-respectively.
 
 
 ## Test Cases <a name="tests"></a>
