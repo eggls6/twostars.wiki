@@ -52,15 +52,14 @@ The following parameters are relevant to describing radiative properties of a st
 * the stellar surface gravity / mass
 
 In order to allow for a self-consistent treatment of these quantities we offer the subroutine
-_insolation1_ that merely requires the input of stellar masses and metallicity1 and determines
-the other values by a Zero Age Main Sequence (ZAMS) least squares fit [(Tout
-et al., 1996)](#t96). This fit, however, underestimates the luminosity values for the Sun a bit,
-so that it was decided to include the subroutine _insolation2_ where explicit values for
+_insolation1_. The latter requires the input of stellar masses and metallicities and completes
+the other values based on a least squares interpolation of observational data of stars on the Zero Age Main Sequence (ZAMS)[(Tout et al., 1996)](#t96). As the fit underestimates the luminosity values for the Sun,
+we decided to include the subroutine _insolation2_ where explicit values for
 the stellar radii and effective temperatures can be entered independently from the stars’
 masses.
 Additionally, we assume that the stars’ energy output is constant in time and that
 the stellar components of the binary star are distant enough to evolve independently
-onto the ZAMS. In other words, we exclude systems that fill their mutual Roche-radii
+on the ZAMS. In other words, we exclude systems that fill their mutual Roche-radii
 as well as systems that exhibit non-negligible mass transfer or common envelope evolution.
 Light travel time corrections for the planetary insolation have been neglected.
 The stellar spectra are modeled via effective temperature based Planck-curves without
