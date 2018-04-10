@@ -33,6 +33,10 @@ This is a consequence of the fact that the binary star - planet configuration co
 ### Orbital Motion
 ![circumbinary planet](https://github.com/eggls6/twostars/tree/master/doc/twostars1.png)
 
+[[/pics/twostars1.png|circumbinary planet]]
+
+![alt text](/pics/twostars2.png)
+
 The planet’s orbit tends to evolve rapidly and significantly in such systems.
 Yet, its time evolution of can be modeled analytically given certain assumptions
 (Georgakarakos & Eggl, 2015; Georgakarakos, 2003, 2009). We assume the system
