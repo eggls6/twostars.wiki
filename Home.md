@@ -135,7 +135,7 @@ The x-axis is aligned with the initial direction of the pericenter of the binary
 note that the angles &phi; and &delta; are projections. The actual angles are measured along
 the planet’s equator, not the orbital plane (ecliptic).
 
-![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars3b.jpg)
+![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars3b.png)
 
 Same as Figure 2 but projected into the xz-plane. The system is coplanar,
 and the z-axis is aligned with the orbital angular momentum axis. The red dot on
