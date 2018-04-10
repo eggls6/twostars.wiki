@@ -83,17 +83,10 @@ the start of the simulation, to ensure that all variables are initialized and th
 the desired initial conditions constitute a dynamically stable system compatible with
 the limitations of the analytical propagator.
 
-2. call _insolation1_ or _insolation2_ to calculate spectrally resolved insolation, i.e. the flux in each band at time _t_.
+2. call _insolation1_ or _insolation2_ to calculate the top-o-the atmosphere insolation at the chosen epoch in the desired spectral bands.
 
-The routine _checkconf_ should be called once before
-the start of the simulation, to ensure that initial conditions are in accordance with
-the limitations of the analytical propagation model.
-
-The subroutines _insolation1_ and _insolation2_ deliver top-of-the-atmosphere insolation values in each of the chosen spectral bands for each star individually. The user can choose between two subroutines, _insolation1_
-or _insolation2_. Both deliver the same output. The subroutine _insolation2_ requires a consistent manual choice of stellar radiative properties, such as mass, radius and effective temperature, whereas _insolation1_ handles this automatically by choosing proper luminosities and effective temperatures on the basis of given stellar mass and metallicity values. The automatic determination
-of stellar radii and effective temperature are based on a relatively large sample
-of Zero Age Main Sequence (ZAMS) stars (Tout et al. 1996). Since the results are based on fits, they do not reproduce exact values for the Sun. Should the user require exact values for stars with known properties such as the Sun, it is recommended to call the routine
-_insolation2_. 
+The user can choose between two subroutines, _insolation1_
+or _insolation2_. Both deliver the same output. Subroutine _insolation2_ requires a consistent manual choice of stellar radiative properties, such as mass, radius and effective temperature, whereas _insolation1_ handles this automatically by choosing proper luminosities and effective temperatures on the basis of given stellar mass and metallicity values. Since the results are based on fits, they do not reproduce exact values for the Sun. Should the user require exact values for stars with known properties such as the Sun, it is recommended to use the routine _insolation2_. 
 
 Common input variables for both subroutines are:
 
