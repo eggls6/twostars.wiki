@@ -53,7 +53,7 @@ The following parameters are relevant to describing radiative properties of a st
 
 In order to allow for a self-consistent treatment of these quantities we offer the subroutine
 _insolation1_. The latter requires the input of stellar masses and metallicities and completes
-the other values based on a least squares interpolation of observational data of stars on the Zero Age Main Sequence (ZAMS)[(Tout et al., 1996)](#t96). As the fit underestimates the luminosity values for the Sun,
+the other values based on a least squares interpolation of observational data of stars on the Zero Age Main Sequence (ZAMS) [(Tout et al., 1996)](#t96). As the fit underestimates the luminosity values for the Sun,
 we decided to include the subroutine _insolation2_ where explicit values for
 the stellar radii and effective temperatures can be entered independently from the stars’
 masses.
