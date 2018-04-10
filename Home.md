@@ -145,9 +145,9 @@ and the z-axis is aligned with the orbital angular momentum axis.
 In order to demonstrate the use of the module _twostars_m_, a test-program
 is provided: _twostars2_ works with the subroutine _insolation2_. The program simulates a simple
 time propagation of the system. The evolution of planetary insolation, declinations
-&delta; and the hour angles &eta; is written in a .csv file. Figures 4 and 5 contain the results of two test cases. The latter feature stars with effective temperatures of 5777 [K]
+&delta; and the hour angles &eta; is written in a .csv file. Figures 4-6 contain the results of several test cases. They feature stars with effective temperatures of 5777 [K]
 and a radius of 1 [Rsun] for G-stars and 5000 [K] and 0.9 [Rsun] for K-stars. 
-A csv file with the input parameters used to generate Figure 4 program output as 
+The input parameters used to generate Figure 4 as well as the corresponding program output are provided in the "validation" folder.
  
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars4.png)
 
