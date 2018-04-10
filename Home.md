@@ -147,22 +147,24 @@ is provided: _twostars2_ works with the subroutine _insolation2_. The program si
 time propagation of the system. The evolution of planetary insolation, declinations
 &delta; and the hour angles &eta; is written in a .csv file. Figures 4 and 5 contain the results of two test cases. The latter feature stars with effective temperatures of 5777 [K]
 and a radius of 1 [Rsun] for G-stars and 5000 [K] and 0.9 [Rsun] for K-stars. 
+A csv file with the input parameters used to generate Figure 4 program output as 
  
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars4.png)
 
-![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars5.png)
-Figure 4: Stellar flux arriving at the planet summed over all
-spectral bands. Top: An Earth-like planet orbits a
-binary with one sunlike G-star and a smaller K-star. The binary star features an elliptic
+Figure 4: An Earth-like planet orbits a
+binary with one sunlike G-star and a smaller K-star. The stellar flux arriving at the planet 
+is calulated in a single spectral band from 1-10000 [1/cm]. The binary star features an elliptic
 orbit (e1=0.5). Significant changes in insolation occur within days. The sudden and
-drops in insolation are due to stellar eclipses. Bottom: The planet orbits two sunlike stars.  
-Two dominant frequencies appear in the insolation. The higher frequency (around 1=20 [1/D] in the top and 1=50
-[1/D] in the bottom graph) is due to the stellar motion. The lower frequency (around
+drops in insolation are due to stellar eclipses. 
+Two dominant frequencies appear in the insolation. The higher frequency (around 1=20 [1/D]) is due to the stellar motion. The lower frequency (around
 1=280 [1/D]) stems from the evolution of the planet’s orbit.
-One can also see that stellar eclipses in the bottom panel are complete for both stars
+
+![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars5.png)
+Figure 5: The planet orbits two sunlike stars.  
+One can also see that stellar eclipses are complete for both stars
 (spikes reach down to the abscissa), since they are of identical size and luminosity.
-In contrast, the smaller K-star in the top panel is not able to block all the light of the
-larger G-star.
+In contrast, the smaller K-class star in Figure 4 is not able to block all the light of the
+larger G-class star.
 
 
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars6.png)
