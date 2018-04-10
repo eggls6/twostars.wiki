@@ -1,10 +1,12 @@
 # Analytic Insolation Calculator for Circumbinary Planets
 
 ## Project
-This project provides a time resolved analytic insolation flux calculation for circumbinary planets on initially
-circular orbits, without the need to propagate orbits numerically.
+This project provides a time resolved insolation flux calculation for circumbinary planets.
+Since the three-body problem is solved analytically for planets on initially
+circular orbit, it is not necessary to propagate orbits numerically. For any time t, the state and insolation 
+of the system can be retrieved immediately.
 
-The module _twostars_m.f90_ contains an analytic orbit propagator (Georgakarakos & Eggl 2015) that describes the orbit evolution of circumbinary planets as well as routines to evaluate the amount and spectral distribution of the insolation on an extended, rotating planet. Stellar eclipses are simulated as well. In Popp & Eggl (2017) this module was coupled with a (proprietary) general circulation model (GCM) to investigate the impact of variable insolation conditions on the climate of Earth-like circumbinary planets.
+The module _twostars_m.f90_ contains the analytic orbit propagator (Georgakarakos & Eggl 2015) that describes the orbit evolution of circumbinary planets as well as routines to evaluate the amount and spectral distribution of the insolation on an extended, rotating planet. Stellar eclipses are simulated as well. In Popp & Eggl (2017) this module was coupled with a (proprietary) general circulation model (GCM) to investigate the impact of variable insolation conditions on the climate of Earth-like circumbinary planets.
 
 
 # Table of Contents
@@ -14,6 +16,7 @@ The module _twostars_m.f90_ contains an analytic orbit propagator (Georgakarakos
 4. [How-to?](#howto)
 5. [Test Cases](#tests)
 5. [Contributors](#contributors)
+
 
 ## References
 [Georgakarakos, N., & Eggl, S. (2015). Analytic orbit propagation for transiting circumbinary planets. The Astrophysical Journal, 802(2), 94.](http://iopscience.iop.org/article/10.1088/0004-637X/802/2/94/meta)
