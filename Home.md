@@ -31,11 +31,6 @@ Circumbinary planets experience potentially large changes in the amount of incid
 This is a consequence of the fact that the binary star - planet configuration constitutes a hierarchical three body problem. 
 
 ### Orbital Motion
-![circumbinary planet](https://github.com/eggls6/twostars/tree/master/doc/twostars1.png)
-
-[[/pics/twostars1.png|circumbinary planet]]
-
-![alt text](/pics/twostars2.png)
 
 The planet’s orbit tends to evolve rapidly and significantly in such systems.
 Yet, its time evolution of can be modeled analytically given certain assumptions
@@ -48,10 +43,10 @@ Furthermore, we assume that the eccentricity vector of the binary star evolves
 due to perturbations of the outer body and General Relativity. The initial eccentricity
 of the planet shall be small. Then, the orbital evolution of the system is determined by
 
-* the system’s masses: m0;m1;m2,
+* the system’s masses: m0; m1; m2,
 * the semimajor axes of the binary star’s and the planet’s orbit: a1; a2,
 * the eccentricity of the binary star’s orbit: e1,
-* and the initial positions (mean longitudes) of all bodies on their respective orbits: M1;M2
+* and the initial positions (mean longitudes) of all bodies on their respective orbits: M1; M2.
 
 The analytic theory developed in Georgakarakos & Eggl (2015) is used in the module
 to propagate the system in time and determine the mutual positions of the binary star
@@ -107,7 +102,7 @@ _insolation2_.
 
 Common input variables for both subroutines are:
 
-|  Input Variables   | in Module      | Units | Description |
+|  Input Variables   | Code      | Units | Description |
 |----------|-------------|------|-------------------------------------------| 
 | &Omega; | spin(1) | [deg] | initial planetary obliquity, i.e. the angle between orbit angular momentum (z-axis) and the x-axis.|
 |  &alpha; |  spin(2) | [deg] | initial angle of precession, angle between x-axis and the planetary spin vector projected onto the xy plane |
@@ -121,24 +116,40 @@ Common input variables for both subroutines are:
 
 Input variables specific for the subroutine _insolation1_ are:
 
-|  Input Variables _insolation1_  | in Module      | Units | Description |
-|----------|-------------|------|-------------------------------------------| 
+|  Input Variables _insolation1_  | Code      | Units | Description |
+|----------|-------------|-------------------------------------|-------------------------------------------|
 | Z1, Z2 | met(1:2)       | [] |		metallicity of each star (0.0001-0.03); solar value 0.02 |
 
 Input variables specific for the subroutine _insolation2_ are:
 
-|  Input Variables _insolation2_  | in Module      | Units | Description |
-|----------|-------------|------|-------------------------------------------| 
+|  Input Variables _insolation2_  | Code     | Units | Description |
+|----------|-------------|-------------------------------------|-------------------------------------------|
 | Teff1, Teff2 | teff(1:2)      |[K] | 			effective temperatures of the stars |
 | R1, R2 | rs(1:2) |[m] | 			stellar (mean) radii |
 
 Output variables common to both routines are:
 
-| Output Variables   | in Module      | Units | Description |
+| Output Variables   | Code     | Units | Description |
 |----------|-------------|-------------------------------------|-------------------------------------------| 
 | &phi; | phi(1:2)|   [deg] |hour angles between zero meridian and stars A and B measured along the equator |
-| &delta; | decl(1:2) | [deg] |declinations of star A and star B with respect to the planet’s equator, &phi; and &delta; are orthogonal|
+| &delta; | decl(1:2) | [deg] |declinations of star A and star B with respect to the planet’s equator|
 | F | bndflux(1:2,1:nbands)	| [W m^-2 sr^-1] |top of the atmosphere flux on the planet for each of the two stars in each band in Watts per square meter per solid angle|
+
+
+![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars2.png)
+Figure 1: The circumbinary planet setup projected into the xy-plane. The quantities
+m0;m1;m2 and r0; r1; r2 denote the masses and the binary-barycentric distances of
+the two stars and the planet, respectively. For a description of the angles, see Table 1.
+The x-axis is aligned with the initial direction of the pericenter of the binary. Please
+note that the angles &phi; and &delta; are projections. The actual angles are measured along
+the planet’s equator, not the orbital plane (ecliptic).
+
+![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars3a.jpg)
+Same as Figure 2 but projected into the xz-plane. The system is coplanar,
+and the z-axis is aligned with the orbital angular momentum axis. The red dot on
+the equator represents the projection of the intersection of the equator and the zeromeridian.
+The angles  &phi; and &delta; show the projected hour angles and declinations of the stars 
+respectively.
 
 
 ## Test Cases <a name="tests"></a>
@@ -152,7 +163,27 @@ can see that the insolation changes are both frequent and of considerable amplit
 This is not only due to the stellar motion itself. The change in the planet’s orbit also
 contributes significantly. 
 
+![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars4.png)
 
+![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars5.png)
+Figure 4: Top of the atmosphere planetary insolation evolution summed over all 14
+spectral bands, given for each star individually. Top: An Earth-like planet orbits a
+binary with one sunlike G-star and a smaller K-star, the binary being on an elliptic
+orbit. Significant changes in insolation occur on the timescale of days. The sudden and
+brief sharp drops in insolation are due to mutual occultations, i.e. one star blocks a part
+or all of the other star’s light. Bottom: The planet moves around two sunlike stars. The
+latter ones are on a circular orbit. Generally, two dominant frequencies in the insolation
+evolution are discernible. The higher frequency (around 1=20 [1/D] in the top and 1=50
+[1/D] in the bottom graph) is due to the stellar motion. The lower frequency (around
+1=280 [1/D]) stems from the evolution of the planet’s orbit, especially its eccentricity.
+One can also see that the occultations in the bottom panel are complete for both stars
+(blue spikes reach down to the x-axis), since they are of identical size and luminosity.
+In contrast, the smaller K-star in the top panel is not able to block all the light of the
+larger G-star.
+
+
+![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars6.png)
+Figure 5: The time evolution of the declination for each star for a planet with Earth-like obliquity.
 
 ## Project Contributors <a name="contributors"></a>
 Siegfried Eggl, Max Popp
