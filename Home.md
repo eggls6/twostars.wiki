@@ -129,7 +129,7 @@ Figures 1 and 2 provide a visualization of the setup.
 
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars2a.png)
 
-Figure 1: The circumbinary planet setup projected into the orbit plane. The quantities
+Figure 1: The circumbinary planet setup projected onto the orbit plane. The quantities
 m0; m1; m2 and a1, a2 denote the system masses and semimajor axes of the binary and the planetary orbit, respectively. 
 The x-axis is aligned with the initial direction of the pericenter of the binary. Please
 note that the angles &phi; and &delta; are projections. The actual angles are measured along
