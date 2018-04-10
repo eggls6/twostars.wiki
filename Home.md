@@ -63,7 +63,7 @@ on the ZAMS. In other words, we exclude systems that fill their mutual Roche-rad
 as well as systems that exhibit non-negligible mass transfer or common envelope evolution.
 Light travel time corrections for the planetary insolation have been neglected as well.
 The stellar spectra are modeled via effective temperature based Planck-curves without
-emission or absorption lines. The band-integrated fluxes are then calculated using an
+emission or absorption lines. The spectral band flux is calculated using an
 iterative method developed by [Widger Jr & Woodall (1976)](#ww76). This can be changed by
 modifying the subroutine _intplanckwn_.
 
