@@ -46,10 +46,10 @@ For details on the analytic theory see [Georgakarakos & Eggl (2015)](#ge2015).
 ### Stellar Radiative Properties
 The following parameters are relevant to describing radiative properties of a star such as its luminosity and the spectral distribution of its light. 
 
-* the stellar radius
-* the star's effective temperature
-* the stellar metallicity
-* the stellar surface gravity / mass
+* the stellar radius,
+* the star's effective temperature,
+* the stellar metallicity,
+* the stellar surface gravity / mass.
 
 In order to allow for a self-consistent treatment of these quantities we offer the subroutine
 _insolation1_. The latter requires the input of stellar masses and metallicities and completes
