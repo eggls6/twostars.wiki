@@ -85,7 +85,7 @@ the start of the simulation, to ensure that all variables have been correctly in
 the desired initial conditions constitute a dynamically stable system compatible with
 the limitations of the analytical propagator.
 
-3. call _insolation1_ or _insolation2_ to calculate the top-o-the atmosphere insolation at the chosen epoch in the desired spectral bands.
+3. call _insolation1_ or _insolation2_ to calculate the top-of-the-atmosphere insolation at the chosen epoch in the desired spectral bands.
 
 The user can choose between two subroutines, _insolation1_
 or _insolation2_. Both deliver the same output. Subroutine _insolation2_ requires a consistent manual choice of stellar radiative properties, such as mass, radius and effective temperature, whereas _insolation1_ handles this automatically by choosing proper luminosities and effective temperatures on the basis of given stellar mass and metallicity values. Since the results are based on fits, they do not reproduce exact values for the Sun. Should the user require exact values for stars with known properties such as the Sun, it is recommended to use the routine _insolation2_. 
