@@ -6,22 +6,16 @@ Since the three-body problem is solved analytically for planets on initially
 circular orbit, it is not necessary to propagate orbits numerically. For any time t, the state and insolation 
 of the system can be retrieved immediately.
 
-The module _twostars_m.f90_ contains the analytic orbit propagator (Georgakarakos & Eggl 2015) that describes the orbit evolution of circumbinary planets as well as routines to evaluate the amount and spectral distribution of the insolation on an extended, rotating planet. Stellar eclipses are simulated as well. In Popp & Eggl (2017) this module was coupled with a (proprietary) general circulation model (GCM) to investigate the impact of variable insolation conditions on the climate of Earth-like circumbinary planets.
+The module _twostars_m.f90_ contains the analytic orbit propagator [(Georgakarakos & Eggl 2015)](#ge2015) that describes the orbit evolution of circumbinary planets as well as routines to evaluate the amount and spectral distribution of the insolation on an extended, rotating planet. Stellar eclipses are simulated as well. In [Popp & Eggl (2017)](#pe2017) this module was coupled with a (proprietary) general circulation model (GCM) to investigate the impact of variable insolation conditions on the climate of Earth-like circumbinary planets.
 
 
 # Table of Contents
-1. [References](#references)
-2. [Project Language](#project-language)
-3. [Background](#background)
-4. [How-to?](#howto)
-5. [Test Cases](#tests)
+1. [Project Language](#project-language)
+2. [Background](#background)
+3. [How-to?](#howto)
+4. [Test Cases](#tests)
 5. [Contributors](#contributors)
-
-
-## References
-[Georgakarakos, N., & Eggl, S. (2015). Analytic orbit propagation for transiting circumbinary planets. The Astrophysical Journal, 802(2), 94.](http://iopscience.iop.org/article/10.1088/0004-637X/802/2/94/meta)
-
-[Popp, M., & Eggl, S. (2017). Climate variations on Earth-like circumbinary planets. Nature communications, 8, 14957.](https://www.nature.com/articles/ncomms14957)
+6. [References](#references)
 
 ## Project Language
 Fortran 90
@@ -34,7 +28,7 @@ This is a consequence of the fact that the binary star - planet configuration co
 
 The planet’s orbit tends to evolve rapidly and significantly in such systems.
 Yet, its time evolution of can be modeled analytically given certain assumptions
-(Georgakarakos & Eggl, 2015; Georgakarakos, 2003, 2009). We assume the system
+[(Georgakarakos & Eggl, 2015)](#ge2015). We assume the system
 to be co-planar, i.e. all bodies move in the same plane perpendicular to the system’s
 angular momentum vector. 
 The variations in the semimajor axes of both, binary and
@@ -48,7 +42,7 @@ of the planet shall be small. Then, the orbital evolution of the system is deter
 * the eccentricity of the binary star’s orbit: e1,
 * and the initial positions (mean longitudes) of all bodies on their respective orbits: M1; M2.
 
-The analytic theory developed in Georgakarakos & Eggl (2015) is used in the module
+The analytic theory developed in [Georgakarakos & Eggl (2015)](#ge2015) is used in the module
 to propagate the system in time and determine the mutual positions of the binary star
 and the planet.
 
@@ -73,7 +67,7 @@ as well as systems that exhibit non-negligible mass transfer or common envelope 
 Light travel time corrections for the planetary insolation have been neglected.
 The stellar spectra are modeled via effective temperature based Planck-curves without
 emission or absorption lines. The band-integrated fluxes are then calculated using an
-iterative method developed by Widger Jr & Woodall (1976). This can be changed by
+iterative method developed by [Widger Jr & Woodall (1976)](#ww76). This can be changed by
 modifying the subroutine _intplanckwn_.
 
 ### Stellar Eclipses
@@ -187,3 +181,10 @@ Figure 5: The time evolution of the declination for each star for a planet with 
 
 ## Project Contributors <a name="contributors"></a>
 Siegfried Eggl, Max Popp
+
+## References
+[Georgakarakos, N., & Eggl, S. (2015). Analytic orbit propagation for transiting circumbinary planets. The Astrophysical Journal, 802(2), 94.](http://iopscience.iop.org/article/10.1088/0004-637X/802/2/94/meta) <a name="ge2015"></a>
+
+[Popp, M., & Eggl, S. (2017). Climate variations on Earth-like circumbinary planets. Nature communications, 8, 14957.](https://www.nature.com/articles/ncomms14957)<a name="pe2017"></a>
+
+[Widger Jr, W. K., & Woodall, M. P. (1976). Integration of the Planck blackbody radiation function. Bulletin of the American Meteorological Society, 57(10), 1217-1219.](https://journals.ametsoc.org/doi/abs/10.1175/1520-0477(1976)057%3C1217%3AIOTPBR%3E2.0.CO%3B2) <a name="ww76"></a>
