@@ -12,7 +12,7 @@ The module _twostars_m.f90_ contains the analytic orbit propagator [(Georgakarak
 1. [Project Language](#project-language)
 2. [Background](#background)
 3. [How-to?](#howto)
-4. [Test Cases](#tests)
+4. [Validation Test Cases](#tests)
 5. [Contributors](#contributors)
 6. [References](#references)
 
@@ -140,7 +140,7 @@ Same as Figure 2 but projected into the xz-plane. The system is coplanar,
 and the z-axis is aligned with the orbital angular momentum axis. 
 
 
-## Test Cases <a name="tests"></a>
+## Validation Test Cases <a name="tests"></a>
 In order to demonstrate the use of the module _twostars_m_, a test-program
 is provided: _twostars2_ works with the subroutine _insolation2_. The program simulates a simple
 time propagation of the system. The evolution of planetary insolation, declinations
