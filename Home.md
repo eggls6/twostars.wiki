@@ -125,6 +125,7 @@ Output variables common to both routines are:
 | &delta; | decl(1:2) | [deg] |Declinations of star A and star B with respect to the planet’s equator.|
 | F | bndflux(1:2,1:nbands)	| [W m^-2 sr^-1] |Top of the atmosphere flux on the planet for each of the two stars in each spectral band.|
 
+Figures 1 and 2 provide a visualization of the setup.
 
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars2a.png)
 
