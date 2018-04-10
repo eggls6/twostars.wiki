@@ -144,8 +144,7 @@ and the z-axis is aligned with the orbital angular momentum axis.
 In order to demonstrate the use of the module _twostars_m_, a test-program
 is provided: _twostars2_ works with the subroutine _insolation2_. The program simulates a simple
 time propagation of the system. The evolution of planetary insolation, declinations
-&delta; and the hour angles &eta; is written in a .csv file. Figures 4 to 6 contain the results of two test cases. 
-They were generated using effective temperatures of 5777 [K]
+&delta; and the hour angles &eta; is written in a .csv file. Figures 4 and 5 contain the results of two test cases. The latter feature stars with effective temperatures of 5777 [K]
 and a radius of 1 [Rsun] for G-stars and 5000 [K] and 0.9 [Rsun] for K-stars. One
 can see that the insolation changes are both frequent and of considerable amplitude.
 This is not only due to the stellar motion itself. The change in the planet’s orbit also
@@ -154,24 +153,23 @@ contributes significantly.
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars4.png)
 
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars5.png)
-Figure 4: Top of the atmosphere planetary insolation evolution summed over all
-spectral bands, given for each star individually. Top: An Earth-like planet orbits a
-binary with one sunlike G-star and a smaller K-star, the binary being on an elliptic
-orbit. Significant changes in insolation occur on the timescale of days. The sudden and
-brief sharp drops in insolation are due to mutual occultations, i.e. one star blocks a part
-or all of the other star’s light. Bottom: The planet moves around two sunlike stars. The
-latter ones are on a circular orbit. Generally, two dominant frequencies in the insolation
-evolution are discernible. The higher frequency (around 1=20 [1/D] in the top and 1=50
+Figure 4: Stellar flux arriving at the planet summed over all
+spectral bands. Top: An Earth-like planet orbits a
+binary with one sunlike G-star and a smaller K-star. The binary star features an elliptic
+orbit (e1=0.5). Significant changes in insolation occur within days. The sudden and
+drops in insolation are due to stellar eclipses. Bottom: The planet orbits two sunlike stars.  
+Two dominant frequencies appear in the insolation. The higher frequency (around 1=20 [1/D] in the top and 1=50
 [1/D] in the bottom graph) is due to the stellar motion. The lower frequency (around
-1=280 [1/D]) stems from the evolution of the planet’s orbit, especially its eccentricity.
-One can also see that the occultations in the bottom panel are complete for both stars
-(blue spikes reach down to the x-axis), since they are of identical size and luminosity.
+1=280 [1/D]) stems from the evolution of the planet’s orbit.
+One can also see that stellar eclipses in the bottom panel are complete for both stars
+(spikes reach down to the abscissa), since they are of identical size and luminosity.
 In contrast, the smaller K-star in the top panel is not able to block all the light of the
 larger G-star.
 
 
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars6.png)
-Figure 5: The time evolution of the declination for each star for a planet with Earth-like obliquity.
+Figure 5: The time evolution of the declination for each star for a planet with Earth-like obliquity orbiting
+a binary star at an initial distance of 1 au.
 
 ## Project Contributors <a name="contributors"></a>
 Siegfried Eggl, Max Popp
