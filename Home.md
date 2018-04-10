@@ -126,7 +126,8 @@ Output variables common to both routines are:
 | F | bndflux(1:2,1:nbands)	| [W m^-2 sr^-1] |Top of the atmosphere flux on the planet for each of the two stars in each spectral band.|
 
 
-![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars2.png)
+![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars2a.png)
+
 Figure 1: The circumbinary planet setup projected into the xy-plane. The quantities
 m0;m1;m2 and r0; r1; r2 denote the masses and the binary-barycentric distances of
 the two stars and the planet, respectively. For a description of the angles, see Table 1.
@@ -134,7 +135,8 @@ The x-axis is aligned with the initial direction of the pericenter of the binary
 note that the angles &phi; and &delta; are projections. The actual angles are measured along
 the planet’s equator, not the orbital plane (ecliptic).
 
-![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars3a.jpg)
+![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars3b.jpg)
+
 Same as Figure 2 but projected into the xz-plane. The system is coplanar,
 and the z-axis is aligned with the orbital angular momentum axis. The red dot on
 the equator represents the projection of the intersection of the equator and the zeromeridian.
