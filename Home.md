@@ -30,7 +30,8 @@ Yet, its time evolution of can be modeled analytically given certain assumptions
 to be co-planar, i.e. all bodies move in the same plane perpendicular to the system’s
 angular momentum vector. 
 The variations in the semimajor axes of both, binary and
-planetary orbit are usually negligible, so that they shall be considered to remain constant.
+planetary orbit are small for dynamically stable orbits far from resonance. Hence, changes in the semimajor
+axes are neglected.
 Furthermore, we assume that the eccentricity vector of the binary star evolves
 due to perturbations of the outer body and General Relativity. The initial eccentricity
 of the planet shall be small. Then, the orbital evolution of the system is determined by
