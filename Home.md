@@ -138,15 +138,14 @@ the planet’s equator, not the orbital plane (ecliptic).
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars3b.png)
 
 Same as Figure 2 but projected into the xz-plane. The system is coplanar,
-and the z-axis is aligned with the orbital angular momentum axis. The red dot on
-the equator represents the projection of the intersection of the equator and the zeromeridian.
+and the z-axis is aligned with the orbital angular momentum axis. 
 The angles  &phi; and &delta; show the projected hour angles and declinations of the stars 
 respectively.
 
 
 ## Test Cases <a name="tests"></a>
-In order to demonstrate and discuss the use and results of the module, a test-program
-is provided. "twostars2" works with the subroutine insolation2. The program simulates a simple
+In order to demonstrate the use of the module _twostars_m_, a test-program
+is provided: _twostars2_ works with the subroutine _insolation2_. The program simulates a simple
 time propagation of the system. The evolution of planetary insolation, declinations
 &delta; and the hour angles &eta; is written in a .csv file. Figures 4 to 6 contain the results of two test cases. 
 They were generated using effective temperatures of 5777 [K]
@@ -158,7 +157,7 @@ contributes significantly.
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars4.png)
 
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars5.png)
-Figure 4: Top of the atmosphere planetary insolation evolution summed over all 14
+Figure 4: Top of the atmosphere planetary insolation evolution summed over all
 spectral bands, given for each star individually. Top: An Earth-like planet orbits a
 binary with one sunlike G-star and a smaller K-star, the binary being on an elliptic
 orbit. Significant changes in insolation occur on the timescale of days. The sudden and
