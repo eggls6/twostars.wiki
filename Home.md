@@ -94,36 +94,36 @@ Common input variables for both subroutines are:
 
 |  Input Variables   | Code      | Units | Description |
 |----------|-------------|------|-------------------------------------------| 
-| &Omega; | spin(1) | [deg] | initial planetary obliquity, i.e. the angle between orbit angular momentum (z-axis) and the system's x-axis. The latter is pointing along the initial eccentricity vector of the binary star's orbit.|
-|  &alpha; |  spin(2) | [deg] | initial angle of precession of the planet's spin axis, i.e. angle between the system's x-axis and the planetary spin vector projected onto the orbital xy plane |
-| P      | spin (3) | [days] | rotation period of the planet
-| &eta; |  spin(4)   |  [deg] | (initial) angle between x-axis and zero-meridian measured along the planet’s equator |
-| M1, M2 | man(1:2) |  [deg] | initial positions (mean longitudes) of the binary star and the planet on their respective orbits |
-| t | t | [days] | time at which insolation is evaluated. At t=0 the binary star has a mean longitude of M1, the planet M2, and the planet's orbital eccentricity is e2=0.|
-| m0, m1, m2 | mass(1:3)| [Msun]| 	masses of the primary star, secondary star, and the planet |
-| a1, a2 | semia(1:2)      | [au] |   	 semimajor axes of the binary (inner) and planetary (outer) orbit. 0<a1<a2 |  
+| &Omega; | spin(1) | [deg] | Initial planetary obliquity, i.e. the angle between orbit angular momentum (z-axis) and the system's x-axis. The latter is pointing along the initial eccentricity vector of the binary star's orbit.|
+|  &alpha; |  spin(2) | [deg] | Initial angle of precession of the planet's spin axis, i.e. angle between the system's x-axis and the planetary spin vector projected onto the orbital xy plane. |
+| P      | spin (3) | [days] | Rotation period of the planet.
+| &eta; |  spin(4)   |  [deg] | Initial angle between x-axis and zero-meridian measured along the planet’s equator. |
+| M1, M2 | man(1:2) |  [deg] | Initial positions (mean longitudes) of the binary star and the planet on their respective orbits. |
+| t | t | [days] | Epoch of the system. At t=0 the binary star has a mean longitude of M1, the planet M2, and the planet's orbital eccentricity is e2=0.|
+| m0, m1, m2 | mass(1:3)| [Msun]| 	Masses of the primary star, secondary star, and the planet. |
+| a1, a2 | semia(1:2)      | [au] |   	Semimajor axes of the binary (inner) and planetary (outer) orbit. 0<a1<a2 |  
 | e1  | e1|[] |eccentricity of binary star's orbit  0 <= e1 < 1; the planet starts out on a circular orbit  | 
 
 Input variables specific for the subroutine _insolation1_ are:
 
 |  Input Variables _insolation1_  | Code      | Units | Description |
 |----------|-------------|-------------------------------------|-------------------------------------------|
-| Z1, Z2 | met(1:2)       | [] |		metallicity of each star (0.0001-0.03); solar value 0.02 |
+| Z1, Z2 | met(1:2)       | [] |		Metallicity of each star (0.0001-0.03); The solar value is 0.02. |
 
 Input variables specific for the subroutine _insolation2_ are:
 
 |  Input Variables _insolation2_  | Code     | Units | Description |
 |----------|-------------|-------------------------------------|-------------------------------------------|
-| Teff1, Teff2 | teff(1:2)      |[K] | 			effective temperatures of the stars |
-| R1, R2 | rs(1:2) |[m] | 			stellar (mean) radii |
+| Teff1, Teff2 | teff(1:2)      |[K] | 		Effective temperatures of the stars. |
+| R1, R2 | rs(1:2) |[m] | 			Stellar (mean) radii. |
 
 Output variables common to both routines are:
 
 | Output Variables   | Code     | Units | Description |
 |----------|-------------|-------------------------------------|-------------------------------------------| 
-| &phi; | phi(1:2)|   [deg] |hour angles between zero meridian and stars A and B measured along the equator |
-| &delta; | decl(1:2) | [deg] |declinations of star A and star B with respect to the planet’s equator|
-| F | bndflux(1:2,1:nbands)	| [W m^-2 sr^-1] |top of the atmosphere flux on the planet for each of the two stars in each band in Watts per square meter per solid angle|
+| &phi; | phi(1:2)|   [deg] |Hour angles between zero meridian and stars A and B measured along the equator. |
+| &delta; | decl(1:2) | [deg] |Declinations of star A and star B with respect to the planet’s equator.|
+| F | bndflux(1:2,1:nbands)	| [W m^-2 sr^-1] |Top of the atmosphere flux on the planet for each of the two stars in each spectral band.|
 
 
 ![circumbinary planet](https://github.com/eggls6/doc/blob/master/images/twostars2.png)
