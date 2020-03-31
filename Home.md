@@ -189,7 +189,7 @@ Figure 5: The time evolution of the declination for each star for a planet with 
 a binary star at an initial distance of 1 au.
 
 ## Project Contributors <a name="contributors"></a>
-Siegfried Eggl, Max Popp
+Siegfried Eggl, Max Popp, Anna Zuckerman
 
 ## References
 [Georgakarakos, N., & Eggl, S. (2015). Analytic orbit propagation for transiting circumbinary planets. The Astrophysical Journal, 802(2), 94.](http://iopscience.iop.org/article/10.1088/0004-637X/802/2/94/meta) <a name="ge2015"></a>
