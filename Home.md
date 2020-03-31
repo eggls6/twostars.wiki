@@ -90,6 +90,8 @@ the limitations of the analytical propagator.
 The user can choose between two subroutines, _insolation1_
 or _insolation2_. Both deliver the same output. Subroutine _insolation2_ requires a consistent manual choice of stellar radiative properties, such as mass, radius and effective temperature, whereas _insolation1_ handles this automatically by choosing proper luminosities and effective temperatures on the basis of given stellar mass and metallicity values. Since the results are based on fits, they do not reproduce exact values for the Sun. Should the user require exact values for stars with known properties such as the Sun, it is recommended to use the routine _insolation2_. 
 
+In the subroutine insolation3, stellar spectra are taken from input files input_spectra1.csv and input_spectra2.csv, instead of being calculated as blackbody spectra. Input spectra can be modified by updating these files. This subroutine outputs the weighted stellar spectra and weighted combined spectra at each time step, as well as the set of time-dependent weights. The weights do not depend on the spectra, so if only the weight factors are needed any input spectra (or spectra of one band with flux of 1 unit) can be used to provide a more general output. 
+
 Common input variables for both subroutines are:
 
 |  Input Variables   | Code      | Units | Description |
@@ -117,13 +119,29 @@ Input variables specific for the subroutine _insolation2_ are:
 | Teff1, Teff2 | teff(1:2)      |[K] | 		Effective temperatures of the stars. |
 | R1, R2 | rs(1:2) |[m] | 			Stellar (mean) radii. |
 
-Output variables common to both routines are:
+
+Input variables specific for the subroutine _insolation3_ are:
+
+|  Input Variables _insolation3_  | Code     | Units | Description |
+|----------|-------------|-------------------------------------|-------------------------------------------|
+| R1, R2               | rs(1:2)     |[m] | 			Stellar (mean) radii. |
+| Spectrum1, Spectrum2 | spectra(1:2)|  [photons m^-2 s^-1 A^-1]  | Stellar spectra|
+
+Output variables common to all routines are:
 
 | Output Variables   | Code     | Units | Description |
 |----------|-------------|-------------------------------------|-------------------------------------------| 
 | &phi; | phi(1:2)|   [deg] |Hour angles between zero meridian and stars A and B measured along the equator. |
 | &delta; | decl(1:2) | [deg] |Declinations of star A and star B with respect to the planet’s equator.|
 | Planetary Insolation | bndflux(1:2,1:nbands)	| [W m^-2] |Top of the atmosphere flux on the planet for each of the two stars in each spectral band.|
+
+
+Output variables specific for the subroutine insolation3 are:
+
+|Output Variables insolation3	Code	Units	Description
+|------------------|---------------|-----------|-------------------------------------------------------------| 
+|Distances	   |     dr1, dr2  |	[au]   | Distance from planet to each star   |
+|Spectral weights  |	Weights(1:2) |	[]	| Weight factors to scale each stellar spectrum due to distance to stars and eclipsed area of stars at given time step. |
 
 Figures 1 and 2 provide a visualization of the setup.
 
